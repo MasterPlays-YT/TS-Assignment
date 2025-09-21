@@ -1,0 +1,13 @@
+// Haseeb - 21/09/2025
+// This program stores a person's name and prints a message.
+
+let personName: string = "Haseeb";
+console.log(`Hello ${personName}, welcome to TypeScript learning!`);
+
+// Haseeb - 21/09/2025
+// This program prints 4 operations that equal 8.
+
+console.log(5 + 3);
+console.log(10 - 2);
+console.log(4 * 2);
+console.log(16 / 2);
